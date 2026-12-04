@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T02:01:01.129Z",
+  "updatedAt": "2026-12-04T02:03:08.278Z",
   "wallets": [
     {
       "label": "f1",
@@ -49,7 +49,7 @@
     {
       "label": "f6",
       "address": "0xb47a924Ea2cCe5B6Ec7898A6eFA496FBdEEf42c3",
-      "g": 0.787492,
+      "g": 0.77286,
       "iai": 0,
       "trades": 468,
       "spentWei": "1238888245118413384",
@@ -61,7 +61,7 @@
     "feesG": 0,
     "done": 3110,
     "failed": 45,
-    "planned": 1296
+    "planned": 418
   },
   "events": [
     {
