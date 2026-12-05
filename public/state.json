@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:25:11.453Z",
+  "updatedAt": "2026-12-05T03:27:18.709Z",
   "wallets": [
     {
       "label": "f1",
@@ -31,8 +31,8 @@
     {
       "label": "f4",
       "address": "0xc16E8bf179a8B1CcfD3D5beee2Ff7838BB4F6964",
-      "g": 1.097947,
-      "iai": 0.000022093,
+      "g": 1.159248,
+      "iai": 0,
       "trades": 508,
       "spentWei": "1530451453118901123",
       "stuck": false
