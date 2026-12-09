@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T02:45:05.715Z",
+  "updatedAt": "2026-12-09T02:47:12.811Z",
   "wallets": [
     {
       "label": "f1",
@@ -61,7 +61,7 @@
     "feesG": 0,
     "done": 3110,
     "failed": 45,
-    "planned": 418
+    "planned": 90
   },
   "events": [
     {
