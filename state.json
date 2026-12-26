@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26T20:34:22.050Z",
+  "updatedAt": "2026-12-26T20:36:30.433Z",
   "wallets": [
     {
       "label": "f1",
       "address": "0x3B0518951aa99efFE3554dA087fBd6657a30EB46",
-      "g": 0,
+      "g": 0.000031,
       "iai": 0,
       "trades": 567,
       "spentWei": "1833801717397495467",
@@ -13,7 +13,7 @@
     {
       "label": "f2",
       "address": "0xf418B102b77cadcE2f3D9153077A2d3Da9527fF5",
-      "g": 0,
+      "g": 0.000031,
       "iai": 0,
       "trades": 550,
       "spentWei": "1840162752965299655",
@@ -22,7 +22,7 @@
     {
       "label": "f3",
       "address": "0x5576a66967668D6e36cC70b7D51c30938E99ffE3",
-      "g": 0,
+      "g": 0.000031,
       "iai": 0,
       "trades": 538,
       "spentWei": "1728288354779798115",
